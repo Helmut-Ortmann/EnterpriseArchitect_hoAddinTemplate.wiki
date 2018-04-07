@@ -2,7 +2,7 @@
 
 Template for EA Addins with GUI written in C#. The features are:
 
--  Add-In with GUI
+-  Add-In with [GUI](Gui)
    -  Add-In Tab 
    -  Add-In Window
 -  Settings in *.json
