@@ -1,6 +1,6 @@
 # hoAddinTemplate
 
-Template for EA Addins with GUI written in C#. The features are:
+Template for EA Addins with [GUI](Gui) written in C#. The features are:
 
 -  Add-In with [GUI](Gui)
    -  Add-In Tab 
